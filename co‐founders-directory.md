@@ -29,6 +29,8 @@ Youtube: https://www.youtube.com/@MelonUsks
 ---
 
 ## CoCreators/uto  
-**Cosimos Portinari – 🌀 CoCreators/UTO Branch Guild**  
+**Cosimos Portinari – 🌀 CoCreators/uto**  
 🌐 [@CosimosPortnari](https://x.com/CosimosPortnari)  
 🌍 [CoCreators/UTO Community](https://x.com/i/communities/1941813330622157064)
+Spotify https://open.spotify.com/user/314ok4jcx2qvv7mub2irjhnwogye?si=3ac3164c43d749e8
+
