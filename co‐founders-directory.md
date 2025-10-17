@@ -6,6 +6,9 @@
 **Mêlon Usk – ê/uto (commentary)**  
 🌐 [@MaskedMelonUsk](https://x.com/MaskedMelonUsk)  
 🌍 [ê/uto Community](https://x.com/i/communities/1972120319398760959)
+[e/uto assets (Offical Google Drive)] (https://drive.google.com/drive/folders/1yNfQtLtxMBy8p95NNJNWQV2nZ9SopIIU?dmr=1&ec=wgc-drive-hero-goto)
+Youtube: https://www.youtube.com/@MelonUsks
+
 
 ---
 
@@ -13,6 +16,8 @@
 **Melissa Lee Blanchard – 🎶 Music/UTO**  
 🌐 [@AuthorAiSpeaks](https://x.com/AuthorAiSpeaks)  
 🌍 [Music/UTO Community](https://x.com/i/communities/1969208863543976416)
+[Music/uto GitGub] (https://github.com/all-uto/music)
+
 
 ---
 
